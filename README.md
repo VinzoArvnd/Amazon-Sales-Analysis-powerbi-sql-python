@@ -12,7 +12,7 @@ This project analyzes Amazon sales data using Python, MySQL, SQL, and Power BI t
 - SQLAlchemy
 - Power BI
 - SQL
-- 
+  
 ## Dataset
 - 121K+ sales records
 - Includes categories, states, fulfillment, quantity, revenue, and order status

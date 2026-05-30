@@ -23,11 +23,8 @@ This project analyzes Amazon sales data using Python, MySQL, SQL, and Power BI t
 
 ## Dashboards Created
 ### Executive Dashboard
-- Total Revenue
-- Total Orders
-- Quantity Sold
-- Monthly Sales Trend
-- Top States by Revenue
+<img width="1319" height="741" alt="Dashboard-1" src="https://github.com/user-attachments/assets/0797ec76-7b8a-4ed6-a2b5-f4e49bbf538a" />
+
 
 ### Category & Customer Analysis
 - Category-wise Revenue

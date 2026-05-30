@@ -3,14 +3,16 @@
 ## Project Overview
 This project analyzes Amazon sales data using Python, MySQL, SQL, and Power BI to generate business insights and interactive dashboards.
 
-## Tools & Technologies
+## Tech Stack
+
 - Python
 - Pandas
+- NumPy
 - MySQL
-- SQL
-- Power BI
 - SQLAlchemy
-
+- Power BI
+- SQL
+- 
 ## Dataset
 - 121K+ sales records
 - Includes categories, states, fulfillment, quantity, revenue, and order status
@@ -27,16 +29,12 @@ This project analyzes Amazon sales data using Python, MySQL, SQL, and Power BI t
 
 
 ### Category & Customer Analysis
-- Category-wise Revenue
-- Order Status Distribution
-- Top Cities by Revenue
-- B2B vs Retail Revenue
+<img width="1313" height="743" alt="Dashboard-2" src="https://github.com/user-attachments/assets/0317f532-823e-4d90-991c-f5cba25cbeb5" />
+
 
 ### Operational Analysis
-- Fulfillment Analysis
-- Courier Status Analysis
-- Quantity by Size
-- Top States by Quantity
+<img width="1319" height="740" alt="Dashboard-3" src="https://github.com/user-attachments/assets/77889b04-6af4-41b9-8350-fa25a4751dbb" />
+
 
 ## Key Insights
 - Maharashtra generated highest revenue.
